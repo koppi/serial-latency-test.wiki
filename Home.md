@@ -1,14 +1,10 @@
-Welcome to the serial-latency-test wiki!
+# Welcome to the serial-latency-test wiki!
 
-
-How to install it?
+## How to install it?
 
 It is a question as no issue tab is open for general public.
-
-$ sh ./autogen.sh 
-
-$ sh ./configure
-
-$ sh ./ltmain.sh
-
-Need help. :)
+```bash
+./autogen.sh 
+./configure
+./ltmain.sh
+```
